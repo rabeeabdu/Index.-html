@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>റബീഹിന്റെ ലോകം</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            flex-direction: column;
+        }
+        .container {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 600px;
+            margin: 20px;
+        }
+        h1 {
+            color: #4682b4;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #5f9ea0;
+            font-size: 1.5em;
+            margin-top: 20px;
+        }
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        .family {
+            margin-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            padding-top: 20px;
+        }
+        .language {
+            font-weight: bold;
+            color: #2e8b57;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ഹായ്, ഞാൻ റബീഹ്!</h1>
+        <p>ഞാൻ മൂന്നാം ക്ലാസ്സിൽ പഠിക്കുന്ന ഒരു നല്ല കുട്ടിയാണ്. എനിക്ക് പുതിയ കാര്യങ്ങൾ പഠിക്കാനും കളിക്കാനും ഒരുപാട് ഇഷ്ടമാണ്.</p>
+
+        <h2>എന്റെ കഴിവുകൾ</h2>
+        <p>എനിക്ക് ഇംഗ്ലീഷും മലയാളവും വളരെ നന്നായി അറിയാം. ഈ രണ്ട് ഭാഷകളിലും സംസാരിക്കാനും വായിക്കാനും എഴുതാനും എനിക്ക് നല്ല കഴിവുണ്ട്.</p>
+
+        <div class="family">
+            <h2>എന്റെ കുടുംബം</h2>
+            <p>എന്റെ കുടുംബത്തിൽ അച്ഛനും അമ്മയും സഹോദരങ്ങളും സഹോദരിയും ഉണ്ട്. ഞങ്ങൾ ഒരുമിച്ച് സന്തോഷത്തോടെ ജീവിക്കുന്നു.</p>
+        </div>
+
+        <p class="footer">റബീഹിന്റെ ലോകത്തേക്ക് സ്വാഗതം!</p>
+    </div>
+</body>
+</html>
